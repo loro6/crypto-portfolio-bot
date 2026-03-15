@@ -1,0 +1,10 @@
+tensorflow
+torch
+pandas
+numpy
+requests
+python-binance
+ta-lib
+scikit-learn
+matplotlib
+seaborn
