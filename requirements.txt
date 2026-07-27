@@ -4,6 +4,7 @@ pandas
 numpy
 requests
 python-binance
+cbpro
 ta-lib
 scikit-learn
 matplotlib
